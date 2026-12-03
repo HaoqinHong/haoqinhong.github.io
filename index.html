@@ -484,12 +484,12 @@
 				letter-spacing: 0.01em;
 			}
 
-			.publication-media.pidg-media {
+			.publication-media.demo-media {
 				min-height: 210px;
 				padding: 2.4rem .75rem .5rem;
 			}
 
-			.pidg-composite {
+			.demo-composite {
 				display: grid;
 				grid-template-columns: repeat(2, minmax(0, 1fr));
 				gap: 3px;
@@ -497,17 +497,17 @@
 				max-width: 260px;
 			}
 
-			.pidg-composite img {
+			.demo-composite img {
 				width: 100%;
 				height: auto;
 				max-height: none;
 			}
 
-			.pidg-composite img:first-child {
+			.demo-composite img:first-child {
 				grid-column: 1 / -1;
 			}
 
-			.pidg-media .publication-zoom-btn {
+			.demo-media .publication-zoom-btn {
 				top: .45rem;
 				bottom: auto;
 			}
@@ -1165,8 +1165,8 @@
 							<div class="section-interest-title">Physical Constitutive Representation Learning</div>
 							<div class="publication-list">
 								<div class="publication-item">
-									<div class="publication-media pidg-media">
-										<div class="pidg-composite">
+									<div class="publication-media demo-media">
+										<div class="demo-composite">
 											<img src="images/overview_pidg.jpg" width="2551" height="840" alt="Physics-Informed Deformable Gaussian Splatting overview">
 											<img src="images/pidg-dry_ice.gif" width="400" height="228" loading="lazy" alt="Dry ice fog evolving over time">
 											<img src="images/pidg-cloth.gif" width="400" height="228" loading="lazy" alt="Cloth changing shape over time">
@@ -1201,8 +1201,12 @@
 								</div>
 								
 								<div class="publication-item">
-									<div class="publication-media" style="min-height: 210px;">
-										<img src="images/morphtwin-framework.png" alt="Morphtwin method framework" loading="lazy">
+									<div class="publication-media demo-media">
+										<div class="demo-composite">
+											<img src="images/morphtwin-framework.png" width="2000" height="919" alt="MorphTwin method framework" loading="lazy">
+											<img src="images/morphtwin-dual-arm-transfer.gif" width="320" height="180" alt="Two robot arms transferring a piece of fabric" loading="lazy">
+											<img src="images/morphtwin-soft-book.gif" width="320" height="180" alt="A book bending after its material is made softer" loading="lazy">
+										</div>
 										<div class="publication-tag">Under Review</div>
 									</div>
 									<div class="publication-content">
