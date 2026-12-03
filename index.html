@@ -484,6 +484,34 @@
 				letter-spacing: 0.01em;
 			}
 
+			.publication-media.pidg-media {
+				min-height: 210px;
+				padding: 2.4rem .75rem .5rem;
+			}
+
+			.pidg-composite {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 3px;
+				width: 100%;
+				max-width: 260px;
+			}
+
+			.pidg-composite img {
+				width: 100%;
+				height: auto;
+				max-height: none;
+			}
+
+			.pidg-composite img:first-child {
+				grid-column: 1 / -1;
+			}
+
+			.pidg-media .publication-zoom-btn {
+				top: .45rem;
+				bottom: auto;
+			}
+
 			.publication-list {
 				display: flex;
 				flex-direction: column;
@@ -1137,8 +1165,12 @@
 							<div class="section-interest-title">Physical Constitutive Representation Learning</div>
 							<div class="publication-list">
 								<div class="publication-item">
-									<div class="publication-media" style="min-height: 210px;">
-										<img src="images/overview_pidg.jpg" alt="Physics-Informed Deformable Gaussian Splatting overview">
+									<div class="publication-media pidg-media">
+										<div class="pidg-composite">
+											<img src="images/overview_pidg.jpg" width="2551" height="840" alt="Physics-Informed Deformable Gaussian Splatting overview">
+											<img src="images/pidg-dry_ice.gif" width="400" height="228" loading="lazy" alt="Dry ice fog evolving over time">
+											<img src="images/pidg-cloth.gif" width="400" height="228" loading="lazy" alt="Cloth changing shape over time">
+										</div>
 										<div class="publication-tag">AAAI 2026</div>
 									</div>
 									<div class="publication-content">
@@ -1164,7 +1196,7 @@
 									<div class="keyword-row"> 
 										<span class="keyword-chip">Dynamic 3D Reconstruction</span>
 										<span class="keyword-chip">Physical Intelligence</span>
-									</div>	
+									</div>
 									</div>
 								</div>
 								
@@ -1341,7 +1373,7 @@
 												<b style="color: #000000aa; font-weight: 600;">University of Science and Technology of China (USTC)</b>
 												<br><b><a href="https://saids.ustc.edu.cn/main.htm" target="_blank">School of Artificial Intelligence and Data Science</a></b> | 2025.9 - 2028.7
 												<br><b>M.Phil in Intelligence Science and Technology - Artificial Intelligence</b>
-												<br><span class="awards-note">Postgraduate Recommendation | Advisor: Prof. Jingrun Chen and Prof. Weinan E</span>
+												<br><span class="awards-note">Postgraduate Recommendation | Advisor: Prof. Jingrun Chen and Prof. Weinan E.</span>
 												<br><b>中国科学技术大学人工智能与数据科学学院智能科学与技术学术型硕士</b>
 											</div>
 										</li>
@@ -1351,7 +1383,7 @@
 												<b style="color: #000000aa; font-weight: 600;">Southwest University (SWU)</b>
 												<br><b>Top Talent Program - <a href="https://ylpsy.swu.edu.cn/" target="_blank">Yuan Longping Academy</a></b> | 2021.9 - 2025.7
 												<br><b>B.Eng in Computer Science and Technology</b>
-												<br><span class="awards-note">Average Score: 91.3 / 100 | Advisor: Prof. Xiaofang Hu</span>
+												<br><span class="awards-note">Average Score: 91.3 / 100 | Advisor: Prof. Xiaofang Hu.</span>
 												<br><b>西南大学袁隆平书院（拔尖人才培养计划）计算机科学与技术工学学士</b>
 											</div>
 										</li>
@@ -1360,7 +1392,7 @@
 											<div>
 												<b style="color: #000000aa; font-weight: 600;">University of California, Los Angeles (UCLA)</b>
 												<br><b>Visiting Student in Data Science</b> | 2022.9 - 2023.1
-												<br><span class="awards-note"> Jointly funded by the Southwest University International Office Overseas Exchange & Study Special Grant and the Yuan Longping College Special Scholarship for Overseas Visiting Study (First-Class), earning a GPA of 4.0 / 4.0</span>									
+												<br><span class="awards-note"> Jointly funded by the Southwest University International Office Overseas Exchange & Study Special Grant and the Yuan Longping College Special Scholarship for Overseas Visiting Study (First-Class), earning a GPA of 4.0 / 4.0.</span>									
 												<br><b>加州大学洛杉矶分校数据科学项目访问学生</b>
 											</div>
 										</li>
@@ -1391,7 +1423,7 @@
 													<div>
 														<b style="color: #000000aa; font-weight: 600;"><a href="https://klingai.com/app" target="_blank">KlingAI Research (Kuaishou)</a> · GenAI Foundation Model Group, Video Model Department</b>
 														<br><b><small>Multimodal Video Generation Algorithm Intern</small></b> | 2026.10 - Present
-														<br><span class="awards-note internship-note">(a) Agentic VideoGen for physically grounded generative re-rendering, (b) agentic Real2Sim2Real for deformable object manipulation, (c) and robot-use agent pre-training</span>
+														<br><span class="awards-note internship-note">(a) Agentic VideoGen for physically grounded generative re-rendering, (b) agentic Real2Sim2Real for deformable object manipulation, (c) and robot-use agent pre-training.</span>
 														<br><b>可灵 KlingAI (快手科技) - 视频模型部 GenAI 基座模型组 - 多模态视频生成算法实习生</b>
 													</div>
 												</li>
@@ -1401,7 +1433,7 @@
 													<div>
 														<b style="color: #000000aa; font-weight: 600;"><a href="https://www.hoyoverse.com/zh-cn/" target="_blank">miHoYo Technology</a> · Fundamental Technology Research Team</b>
 														<br><b><small>Researcher (Intern) in Game Engine AIGC Technology</small></b> | 2026.7 - 2026.8
-														<br><span class="awards-note internship-note">PBR material generation from coarse color blocks and 3D meshes for anime-style game assets</span>
+														<br><span class="awards-note internship-note">PBR material generation from coarse color blocks and 3D meshes for anime-style game assets.</span>
 <br><b>米哈游科技 - 基础技术研究团队 - 游戏引擎 AIGC 技术方向研究员</b>
 													</div>
 												</li>
@@ -1410,7 +1442,7 @@
 													<div>
 														<b style="color: #000000aa; font-weight: 600;">UBISOFT Global Research & Development · <a href="https://www.ubisoft.com/en-us/studio/laforge" target="_blank">UBISOFT La Forge Team</a></b>
 														<br><b><small>Student Researcher in World Building & Rendering</small></b> | 2026.2 - 2026.7
-														<br><span class="awards-note internship-note">Feed-forward PBR inverse rendering and automated 3D asset texturing from low-poly models, integrated into AAA game production pipelines</span>
+														<br><span class="awards-note internship-note">Feed-forward PBR inverse rendering and automated 3D asset texturing from low-poly models, integrated into AAA game production pipelines.</span>
 <br><b>育碧娱乐软件公司全球研发部门 La Forge 团队 - 世界重建和渲染方向学生研究员</b>
 													</div>
 												</li>
@@ -1419,7 +1451,7 @@
 													<div>
 														<b style="color: #000000aa; font-weight: 600;">iFLYTEK Research & Development Group · <a href="https://xinghuo.xfyun.cn/" target="_blank">SparkDesk Foundation Model Team</a></b>
 														<br><b><small>Assistant Research Algorithm Engineer in Multimodal-LLMs Post-Training</small></b> | 2025.9 - 2026.1
-														<br><span class="awards-note internship-note">Vision-Language-Model supervised fine-tuning and reinforcement learning post-training, exploring generalization from games to mathematical reasoning</span>
+														<br><span class="awards-note internship-note">Vision-Language-Model supervised fine-tuning and reinforcement learning post-training, exploring generalization from games to mathematical reasoning.</span>
 <br><b> 讯飞星火 SparkDesk 基座模型团队 - 多模态大模型后训练方向助理算法研究工程师</b>
 													</div>
 												</li>
