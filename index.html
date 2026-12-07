@@ -504,8 +504,26 @@
 				max-height: none;
 			}
 
-			.demo-composite img:first-child {
+			.demo-composite > img:first-child {
 				grid-column: 1 / -1;
+			}
+
+			.demo-clip {
+				position: relative;
+				min-width: 0;
+				margin: 0;
+			}
+
+			.demo-clip figcaption {
+				position: absolute;
+				bottom: 3px;
+				right: 3px;
+				max-width: calc(100% - 6px);
+				padding: 1px 4px;
+				border-radius: 3px;
+				background-color: #143b70;
+				color: #fff;
+				font: 400 7px/1.25 var(--site-font);
 			}
 
 			.demo-media .publication-zoom-btn {
@@ -1169,8 +1187,14 @@
 									<div class="publication-media demo-media">
 										<div class="demo-composite">
 											<img src="images/overview_pidg.jpg" width="2551" height="840" alt="Physics-Informed Deformable Gaussian Splatting overview">
-											<img src="images/pidg-dry_ice.gif" width="400" height="228" loading="lazy" alt="Dry ice fog evolving over time">
-											<img src="images/pidg-cloth.gif" width="400" height="228" loading="lazy" alt="Cloth changing shape over time">
+											<figure class="demo-clip">
+												<img src="images/pidg-dry_ice.gif" width="400" height="228" loading="lazy" alt="Dry ice fog evolving over time">
+												<figcaption>Fluid Reconstruction</figcaption>
+											</figure>
+											<figure class="demo-clip">
+												<img src="images/pidg-cloth.gif" width="400" height="228" loading="lazy" alt="Cloth changing shape over time">
+												<figcaption>Cloth Reconstruction</figcaption>
+											</figure>
 										</div>
 										<div class="publication-tag">AAAI 2026</div>
 									</div>
@@ -1208,8 +1232,14 @@
 									<div class="publication-media demo-media">
 										<div class="demo-composite">
 											<img src="images/morphtwin-framework.png" width="2082" height="918" alt="MorphTwin method framework" loading="lazy">
-											<img src="images/morphtwin-dual-arm-transfer.gif" width="320" height="180" alt="Two robot arms transferring a piece of fabric" loading="lazy">
-											<img src="images/morphtwin-soft-book.gif" width="320" height="180" alt="A book bending after its material is made softer" loading="lazy">
+											<figure class="demo-clip">
+												<img src="images/morphtwin-dual-arm-transfer.gif" width="320" height="180" alt="Two robot arms transferring a piece of fabric" loading="lazy">
+												<figcaption>Physics Engine Import</figcaption>
+											</figure>
+											<figure class="demo-clip">
+												<img src="images/morphtwin-soft-book.gif" width="320" height="180" alt="A book bending after its material is made softer" loading="lazy">
+												<figcaption>Material Editing</figcaption>
+											</figure>
 										</div>
 										<div class="publication-tag">Under Review</div>
 									</div>
@@ -1232,8 +1262,14 @@
 									<div class="publication-media demo-media">
 										<div class="demo-composite">
 											<img src="images/physwonder-framework.png" alt="PhysWonder method framework" loading="lazy">
-											<img src="images/physwonder-butter.gif" width="320" height="180" alt="PhysWonder-3D result for heating butter in a pan" loading="lazy">
-											<img src="images/physwonder-ctrl-butter.gif" width="320" height="180" alt="PhysWonder-Ctrl result for heating butter in a pan" loading="lazy">
+											<figure class="demo-clip">
+												<img src="images/physwonder-butter.gif" width="320" height="180" alt="PhysWonder-3D result for heating butter in a pan" loading="lazy">
+												<figcaption>PhysWonder-3D</figcaption>
+											</figure>
+											<figure class="demo-clip">
+												<img src="images/physwonder-ctrl-butter.gif" width="320" height="180" alt="PhysWonder-Ctrl result for heating butter in a pan" loading="lazy">
+												<figcaption>PhysWonder-Ctrl</figcaption>
+											</figure>
 										</div>
 										<div class="publication-tag">Under Review</div>
 									</div>
